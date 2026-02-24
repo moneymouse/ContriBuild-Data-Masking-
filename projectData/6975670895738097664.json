@@ -1,0 +1,38 @@
+{
+  "Basic": {
+    "id": "6975670895738097664",
+    "name": "",
+    "domain": "test",
+    "detail": "",
+    "logo": "",
+    "avatar": "",
+    "background": "",
+    "introduction": ""
+  },
+  "SM": {
+    "twitter": null,
+    "discord": null,
+    "medium": null,
+    "telegram": null,
+    "mirror": null,
+    "website": ""
+  },
+  "Module": {
+    "useRank": {
+      "isUsed": true,
+      "scope": [0]
+    },
+    "useLevel": true,
+    "useMint": {
+      "isUsed": true,
+      "contract": "",
+      "background": "",
+      "description": "",
+      "name": "",
+      "autoMint": true
+    },
+    "useBadge": true
+  },
+  "OnBoarding": [],
+  "Tasks": []
+}

@@ -1,0 +1,205 @@
+{
+  "Basic": {
+    "id": "6956087007982391299",
+    "name": "Contri",
+    "domain": "Contri",
+    "detail": "Use Contri to better understand your community and drive positive changes.",
+    "logo": "https://s2.loli.net/2022/07/21/bglnHrOKfIZ6mjw.png",
+    "avatar": "https://s2.loli.net/2022/07/21/bglnHrOKfIZ6mjw.png",
+    "background": "https://s2.loli.net/2022/07/21/MLnsotz5STflW9J.png",
+    "introduction": "## I. About Contri \n Contri is a modular contribution incentive tool and a DAO internal contribution NFT (SBT) that allows community builders to customize and create an community contribution automation platform. The platform incentivizes community members to contribute and spontaneously participate in community building activities. \n ## II. Contribution NFT \n When the users first enter the community, they are given a non-transferable DAO internal identity NFT. Users will be rewarded with points and badges when they complete each task, following with an upgrade of their identity NFT. Besides, the project founder owns large degrees of freedom to manage and incentivize users to contribute. \n"
+  },
+  "SM": {
+    "twitter": {
+      "id": "1544009634889048065",
+      "handleName": "Contri",
+      "inviteLink": "https://twitter.com/contri_build",
+      "link": "https://twitter.com/contri_build"
+    },
+    "discord": {
+      "id": "998092523195093022",
+      "handleName": "Contri",
+      "inviteLink": "https://discord.gg/D7YeRa8xcJ",
+      "link": "https://discord.gg/D7YeRa8xcJ"
+    }
+  },
+  "Module": {
+    "useRank": {
+      "isUsed": true,
+      "scope": [
+        0
+      ]
+    },
+    "useLevel": true,
+    "useMint": {
+      "autoMint": true,
+      "isUsed": true,
+      "contract": "0xa1791AA9cC079d7B3603A739a091fC13Fa803Dc0",
+      "background": "/home/background/contri/contri",
+      "name": "ContriDAO",
+      "description": "Contri SBT is a non-transferable and quest-based NFT for community members, which records and updates automatically when holders contribute to the DAO."
+    },
+    "useBadge": true
+  },
+  "OnBoarding": [
+    {
+      "type": 0,
+      "payload": {
+        "name": "contri_build",
+        "url": "https://twitter.com/intent/follow?user_id=1544009634889048065",
+        "id": "1544009634889048065"
+      }
+    },
+    {
+      "type": 1,
+      "payload": {
+        "url": "https://discord.com/invite/D7YeRa8xcJ",
+        "name": "Undefined’s Lounge",
+        "id": "891583840156532776"
+      }
+    }
+  ],
+  "Tasks": [
+    {
+      "id": "6956088937513226255",
+      "name": "Contri Collaboration Bounty",
+      "detail": [
+        {
+          "type": 2,
+          "content": "Retweet this [tweet](https://twitter.com/contri_build/status/1564307509325619201) by @contri_build",
+          "payload": {
+            "tweetUrl": "https://twitter.com/contri_build/status/1564307509325619201",
+            "tweetId": "1564307509325619201"
+          }
+        },
+        {
+          "type": 4,
+          "content": "Like this [tweet](https://twitter.com/contri_build/status/1564307509325619201) by @contri_build",
+          "payload": {
+            "tweetUrl": "https://twitter.com/contri_build/status/1564307509325619201",
+            "tweetId": "1564307509325619201"
+          }
+        },
+        {
+          "type": 0,
+          "content": "### Earn & Get Paid at Contri\n✅ Requirement:\nShare and promote our product with many project founders. Connect the project founders with Contri. Once a project enrolls in our product, you are qualified for the following rewards.\n🎁 Reward 1: 40% of transaction value for the paid communities you introduced.\n🎁 Reward 2: 20% of future renewals of those same communities.\n### How-to\nThe first step is to learn about Contri. We have prepared the partnership deck to help you understand what we have been doing. It will also be very helpful to go through the demo. The second step is to reach out to communities and their founders and promote Contri. One way you can do it is to open a collab ticket in communities’ discord. But this is totally up to you on how to communicate with the project team. If you need more information or have any questions, please feel free to open a ticket at #support channel in our discord. We will respond to your ticket ASAP. When the project founders have expressed their interest to continue the discussion, please arrange a meeting for the project team and Contri. You can reach us through discord or the twitter of our representatives: @0xbudae_jjigae and @Pagumazz0k.\nOnce the project has successfully enrolled in our product, the reward will be sent directly to your wallet.\n\nExample:\nYou are a collab manager of Project X. You have introduced our product to the founders and they are interested in learning more about it. Then you can set up a meeting between the project team and us, Contri. Once the project team enrolls in and pays for the Basic Plan fee of 0.5e, you will receive 0.2e (40% of 0.5e) as the first part of the reward.\nIf Project X renews a year later, you will receive another 0.1e (20% of 0.5e) as the second part of the reward.\nIf Project X upgrades from the Basic Plan to the Standard Plan, you will receive an extra 0.2e (40% of additional 0.5e) as the second part of the reward.\nThis will be a great way to earn passive income. The more communities you introduce, the more you will continue to earn. 💵\nMore benefits and rewards for collab managers to come. Stay tuned!\n\nPartnership Deck: https://contri.build/static/media/Deck_Partners.pdf"
+        }
+      ],
+      "point": 50,
+      "auditType": 0,
+      "limit": 1000,
+      "level": 0,
+      "startTime": 1662048000000,
+      "endTime": 1704128400000,
+      "submitFields": [
+        {
+          "name": "Your Twitter:",
+          "displayName": "twitter handle",
+          "placeholder": "twitter handle",
+          "type": 1
+        },
+        {
+          "name": "Tell us which project you've reached out to.",
+          "displayName": "project name",
+          "placeholder": "project name",
+          "type": 1
+        }
+      ],
+      "reward": {
+        "xp": 500
+      },
+      "restriction": {},
+      "status": "ongoing",
+      "displayed": "on"
+    },
+    {
+      "id": "6956139576939253760",
+      "name": "Contri Social Media Challenge",
+      "detail": [
+        {
+          "content": "Like this [tweet](https://twitter.com/contri_build/status/1564307509325619201) by @contri_build",
+          "payload": {
+            "tweetId": "1564307509325619201",
+            "tweetUrl": "https://twitter.com/contri_build/status/1564307509325619201?s=20&t=0XAysx8HFKZYxhl8q7h1nA"
+          },
+          "type": 4
+        },
+        {
+          "content": "Retweet this [tweet](https://twitter.com/contri_build/status/1564307509325619201) by @contri_build",
+          "payload": {
+            "tweetId": "1564307509325619201",
+            "tweetUrl": "https://twitter.com/contri_build/status/1564307509325619201?s=20&t=0XAysx8HFKZYxhl8q7h1nA"
+          },
+          "type": 2
+        },
+        {
+          "content": "Follow @@contri_build on [Twitter](https://twitter.com/intent/follow?user_id=1544009634889048065)",
+          "payload": {
+            "id": "1544009634889048065",
+            "handleName": "@contri_build"
+          },
+          "type": 3
+        },
+        {
+          "content": "Join discord [Contri.build](https://discord.gg/D7YeRa8xcJ) Now",
+          "payload": {
+            "id": "998092523195093022",
+            "inviteUrl": "https://discord.gg/D7YeRa8xcJ"
+          },
+          "type": 6
+        },
+        {
+          "content": "Keep active in this [channel](https://discord.com/channels/998092523195093022/998123505826664518) for 2 days in Contri.build discord. (2 messages are considered active)",
+          "payload": {
+            "inviteUrl": "https://discord.gg/D7YeRa8xcJ",
+            "channelIdsText": "998123505826664518",
+            "dayCount": 2,
+            "messageCount": 2,
+            "guildId": "998092523195093022",
+            "channelIds": [
+              "998123505826664518"
+            ]
+          },
+          "type": 9
+        },
+        {
+          "content": "Participate in this [channel](https://discord.com/channels/998092523195093022/1008748293964189746) for 15s in Contri.build discord",
+          "payload": {
+            "channelIdsText": "1008748293964189746",
+            "inviteUrl": "https://discord.gg/D7YeRa8xcJ",
+            "totalSeconds": 15,
+            "guildId": "998092523195093022",
+            "channelIds": [
+              "1008748293964189746"
+            ]
+          },
+          "type": 10
+        }
+      ],
+      "point": 50,
+      "auditType": 0,
+      "limit": 100,
+      "level": 0,
+      "startTime": 1655654400000,
+      "endTime": 1687190400000,
+      "submitFields": [
+        {
+          "name": "Link",
+          "displayName": "Content",
+          "placeholder": "Your Prove of Work",
+          "type": 0,
+          "payload": {}
+        }
+      ],
+      "reward": {
+        "xp": 200
+      },
+      "restriction": {
+        "levelMax": 9,
+        "levelMin": 1
+      },
+      "status": "ongoing",
+      "displayed": "on"
+    }
+  ]
+}

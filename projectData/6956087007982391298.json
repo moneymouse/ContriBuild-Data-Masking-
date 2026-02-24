@@ -1,0 +1,118 @@
+{
+  "Basic": {
+    "id": "6956087007982391298",
+    "name": "LC Scheme",
+    "domain": "LCScheme",
+    "detail": "“Light Chasers” is a collection of 10,000 NFTs (non-fungible token), featured by the 3 racial categories of Human, Beast and Element. ",
+    "logo": "https://exermon.com/buidlers/LCScheme/Logo.jpg",
+    "avatar": "https://exermon.com/buidlers/LCScheme/Logo.jpg",
+    "background": "https://exermon.com/buidlers/LCScheme/Banner.jpg",
+    "introduction": "## I. About Lightchaser Scheme \n “Light Chasers” is a collection of 10,000 NFTs (non-fungible token), featured by the 3 racial categories of Human, Beast and Element. The collection includes a limited edition of tens of profile pictures, clothing and colors. \n ## II. Holder Rights\n Tokens holders are granted the right to vote for the community-driven functions, products and events. Engaging with the project founder in the Light Chasers Committee, each holder will contribute to the building of the project roadmap.\n "
+  },
+  "SM": {
+    "twitter": {
+      "id": "1549406765254856704",
+      "handleName": "LightChaser",
+      "inviteLink": " https://twitter.com/LCScheme",
+      "link": "https://twitter.com/LCScheme"
+    },
+    "discord": {
+      "id": "973963478547173416",
+      "handleName": "LightChaser",
+      "inviteLink": "https://discord.gg/nKvjuKtJjJ",
+      "link": "https://discord.gg/nKvjuKtJjJ"
+    }
+    },
+  "Module": {
+    "useRank": {
+      "isUsed": true,
+      "scope": [
+        0
+      ]
+    },
+    "useLevel": true,
+    "useMint": {
+    	"isUsed": true,
+	    "contract": "0x0248f5bB8507225d7F1599eC310546448B16FF64"
+    },
+    "useBadge": true
+  },
+  "OnBoarding": [
+    {
+      "type": 0
+    },
+    {
+      "type": 1
+    }
+  ],
+   "Tasks": [
+    {
+        "id": "6956088937513226250",
+        "name": "Like and Retweet LC Scheme",
+        "detail": [
+            {
+                "content": "### Twitter Quest\n Like and Retweet this article (link) the article published by @LightChasernft with your linked account on Twitter. \n\nPlease make sure your account is public and available for everyone to read.",
+                "type": 0
+            }
+        ],
+        "point": 100,
+        "limit": 100,
+        "level": 0,
+        "auditType": 0,
+        "startTime": 1655654400000,
+        "endTime": 1687190400000
+    },
+    {
+        "id": "6956088937513226251",
+        "name": "Discord Invite: 5 Members",
+        "detail": [
+            {
+                "content": "### Discord Invite Quest\n Invite 5 members to LCScheme Discord Server. Invite Link: https://discord.gg/nKvjuKtJjJ \n\n Simply copy the invite link and share it with your friends! The mission will be accomplished once they got a role in the community. We will have so much fun together. Teddy agreed with that. ",
+                "type": 0
+            }
+        ],
+        "point": 200,
+        "limit": 100,
+        "level": 0,
+        "auditType": 0,
+        "startTime": 1655654400000,
+        "endTime": 1687190400000,
+        "submitFields": [
+            {
+                "name": "Link",
+                "displayName": "Content",
+                "placeholder": "Your Prove of Work"
+            }
+        ],
+        "reward":{
+          "xp": 200
+      }
+    },
+    {
+        "id": "6956088937513226252",
+        "name": "Discord Invite: 10 Members",
+        "detail": [
+            {
+                "content": "### Discord Invite Quest\n Invite 10 members to LCScheme Discord Server. Invite Link: https://discord.gg/nKvjuKtJjJ \n\n Simply copy the invite link and share it with your friends! The mission will be accomplished once they got a role in the community. We will have so much fun together. Teddy agreed with that.",
+                "type": 0
+            }
+        ],
+        "point": 200,
+        "limit": 100,
+        "level": 0,
+        "auditType": 0,
+        "startTime": 1687190400000,
+        "endTime": 1697190400000,
+        "submitFields": [
+            {
+                "name": "Link",
+                "displayName": "Content",
+                "placeholder": "Your Prove of Work"
+            }
+        ],
+        "reward":{
+          "xp": 200
+      }
+    }
+  ]
+}

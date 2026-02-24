@@ -1,0 +1,230 @@
+{
+    "Basic": {
+        "id": "6956086454543978496",
+        "name": "Revise",
+        "domain": "revise",
+        "detail": "Revise makes it easy to program your NFTs to react to applications and real-world events.\nTaking them from static images to dynamic content \uD83D\uDCF7 \uD83D\uDC49\uD83C\uDFFD \uD83C\uDFA5",
+        "logo": "https://exermon.com/buidlers/revise/avatar.png",
+        "avatar": "https://exermon.com/buidlers/revise/avatar.png",
+        "background": "https://exermon.com/buidlers/revise/background.png",
+        "introduction": "## I. About Revise\n  Revise is a platform that lets you develop dynamic NFTs. Revise lets you connect the NFTs you build to the real-world data, events, and triggers and lets you program the NFT the way you see fit. E.g., you can connect your NFT to the weather data and have your NFT character wear a hat every time the weather gets hotter, or you can connect your NFT collection to the Unity gaming engine and update the NFT based on the performance of your users.\n## II. How to use Revise?\n  You can get the API keys from the website. Visit https://revise.network\n"
+    },
+    "SM": {
+        "twitter": {
+            "id": "1519572432541319170",
+            "handleName": "ReviseNFT",
+            "inviteLink": "https://twitter.com/ReviseNFT",
+            "link": "https://twitter.com/ReviseNFT"
+        },
+        "discord": {
+            "id": "968106617881112576",
+            "handleName": "Revise",
+            "inviteLink": "https://discord.com/invite/58KzEp5B3T",
+            "link": ""
+        }
+    },
+    "Module": {
+        "useRank": {
+            "isUsed": false,
+            "scope": [
+                0
+            ]
+        },
+        "useLevel": false,
+        "useMint": {
+            "isUsed": false,
+            "contract": ""
+        },
+        "useBadge": true
+    },
+    "OnBoarding": [
+        {
+            "type": 0
+        },
+        {
+            "type": 1
+        }
+    ],
+    "Tasks": [
+        {
+            "id": "6956088937513226242",
+            "name": "🏀Track I : Sports",
+            "detail": [
+                {
+                    "content": "...",
+                    "type": 0
+                }
+            ],
+            "limit": 100,
+            "level": 0,
+            "point": 100,
+            "auditType": 0,
+            "startTime": 1655654400000,
+            "endTime": 1687190400000,
+            "submitFields": [
+                {
+                    "name": "github",
+                    "displayName": "Github Link",
+                    "placeholder": "Submit the github repository link if the project is open source"
+                },
+                {
+                    "name": "summary",
+                    "displayName": "Project Summary",
+                    "placeholder": "You can summarize your project in a few sentences"
+                },
+                {
+                    "name": "feedback",
+                    "displayName": "Feedback",
+                    "placeholder": "If you have any suggestions and feedback for this hackathon, please let us know"
+                }
+            ],
+            "reward":{
+                "xp": 200
+            }
+        },
+        {
+            "id": "6956088937513226243",
+            "name": "🎮Track II : Games",
+            "detail": [
+                {
+                    "content": "...",
+                    "type": 0
+                }
+            ],
+            "point": 100,
+            "limit": 100,
+            "auditType": 0,
+            "level": 0,
+            "startTime": 1655654400000,
+            "endTime": 1687190400000,
+            "submitFields": [
+                {
+                    "name": "github",
+                    "displayName": "Github Link",
+                    "placeholder": "Submit the github repository link if the project is open source"
+                },
+                {
+                    "name": "summary",
+                    "displayName": "Project Summary",
+                    "placeholder": "You can summarize your project in a few sentences"
+                },
+                {
+                    "name": "feedback",
+                    "displayName": "Feedback",
+                    "placeholder": "If you have any suggestions and feedback for this hackathon, please let us know"
+                }
+            ],
+            "reward":{
+                "xp": 200
+            }
+        },
+        {
+            "id": "6956088937513226244",
+            "name": "🏞Track III : Metaverse",
+            "detail": [
+                {
+                    "content": "...",
+                    "type": 0
+                }
+            ],
+            "limit": 100,
+            "level": 0,
+            "point": 100,
+            "auditType": 0,
+            "startTime": 1655654400000,
+            "endTime": 1687190400000,
+            "submitFields": [
+                {
+                    "name": "github",
+                    "displayName": "Github Link",
+                    "placeholder": "Submit the github repository link if the project is open source"
+                },
+                {
+                    "name": "summary",
+                    "displayName": "Project Summary",
+                    "placeholder": "You can summarize your project in a few sentences"
+                },
+                {
+                    "name": "feedback",
+                    "displayName": "Feedback",
+                    "placeholder": "If you have any suggestions and feedback for this hackathon, please let us know"
+                }
+            ],
+            "reward":{
+                "xp": 200
+            }
+        },
+        {
+            "id": "6956088937513226256",
+            "name": "👗Track IV : Fashion",
+            "detail": [
+                {
+                    "content": "...",
+                    "type": 0
+                }
+            ],
+            "point": 100,
+            "auditType": 0,
+            "limit": 100,
+            "level": 0,
+            "startTime": 1655654400000,
+            "endTime": 1687190400000,
+            "submitFields": [
+                {
+                    "name": "github",
+                    "displayName": "Github Link",
+                    "placeholder": "Submit the github repository link if the project is open source"
+                },
+                {
+                    "name": "summary",
+                    "displayName": "Project Summary",
+                    "placeholder": "You can summarize your project in a few sentences"
+                },
+                {
+                    "name": "feedback",
+                    "displayName": "Feedback",
+                    "placeholder": "If you have any suggestions and feedback for this hackathon, please let us know"
+                }
+            ],
+            "reward":{
+                "xp": 200
+            }
+        },
+        {
+            "id": "6956088937513226257",
+            "name": "💰Track V : Sports",
+            "detail": [
+                {
+                    "content": "...",
+                    "type": 0
+                }
+            ],
+            "point": 100,
+            "auditType": 0,
+            "limit": 100,
+            "level": 0,
+            "startTime": 1655654400000,
+            "endTime": 1687190400000,
+            "submitFields": [
+                {
+                    "name": "github",
+                    "displayName": "Github Link",
+                    "placeholder": "Submit the github repository link if the project is open source"
+                },
+                {
+                    "name": "summary",
+                    "displayName": "Project Summary",
+                    "placeholder": "You can summarize your project in a few sentences"
+                },
+                {
+                    "name": "feedback",
+                    "displayName": "Feedback",
+                    "placeholder": "If you have any suggestions and feedback for this hackathon, please let us know"
+                }
+            ],
+            "reward":{
+                "xp": 200
+            }
+        }
+    ]
+}

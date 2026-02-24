@@ -1,0 +1,61 @@
+{
+    "Basic": {
+        "id": "6963549941088129024",
+        "name": "Halfhiding",
+        "domain": "Halfhiding",
+        "detail": "HANGOUT is committed to bring life to the interconnected enigmatic cryptoverse!",
+        "logo": "https://s2.loli.net/2022/08/12/qigv9jN7EOhVyLb.png",
+        "avatar": "https://s2.loli.net/2022/08/12/qigv9jN7EOhVyLb.png",
+        "background": "https://s2.loli.net/2022/08/12/38jfq7ev5QXJVBI.png",
+        "introduction": "## I. About HANGOUT \n HANGOUT is a decentralized multi-blockchain metaverse, being deployed on ETH, BSC, Polygon and etc., as a Web 3 functional platform providing visual infrastructure, API, SDKs, etc. to facilitate various kinds of projects, communities and protocols to sustainably develop in one integrated platform. \n ## II. Integration \n HANGOUT integrates social and business activities, entertainment and contents creation to present the metaverse for both crypto and non-crypto enthusiasts! HANGOUT is committed to bring life to the interconnected enigmatic cryptoverse!"
+    },
+    "SM": {
+        "twitter": {
+            "id": "1500570420927418369",
+            "handleName": "HangoutMeta",
+            "inviteLink": "https://twitter.com/HangoutMeta",
+            "link": "https://twitter.com/HangoutMeta"
+        },
+        "discord": {
+            "id": "948743953681907783",
+            "handleName": "HangoutMeta",
+            "inviteLink": "http://discord.gg/hangoutmeta ",
+            "link": "http://discord.gg/hangoutmeta "
+        }
+    },
+    "Module": {
+        "useRank": { "isUsed": true, "scope": [0] },
+        "useLevel": true,
+        "useMint": {
+            "autoMint": true,
+            "isUsed": true,
+            "contract": "0xa1791AA9cC079d7B3603A739a091fC13Fa803Dc0",
+            "background": "/home/background/hangout/Hangout",
+            "name": "Halfhiding",
+            "description": "HANGOUT is committed to bring life to the interconnected enigmatic cryptoverse!"
+        },
+        "useBadge": true
+    },
+    "OnBoarding": [
+        { "type": 0 },
+        {
+            "type": 0,
+            "payload": {
+                "id": "1534412816920104960",
+                "name": "HalfHidingNFT",
+                "url": "https://twitter.com/HalfHidingNFT"
+            }
+        },
+        { "type": 1 },
+        {
+            "type": 1,
+            "payload": {
+                "id": "976123723583209482",
+                "name": "HalfHidingNFT",
+                "url": "https://discord.com/invite/halfhiding"
+            }
+        }
+    ],
+    "Tasks": [
+    ]
+}

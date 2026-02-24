@@ -1,0 +1,38 @@
+{
+  "Basic": {
+    "id": "6972486512734638080",
+    "name": "NewProject1",
+    "domain": "new-project1",
+    "detail": "",
+    "logo": "",
+    "avatar": "",
+    "background": "",
+    "introduction": ""
+  },
+  "SM": {
+    "twitter": null,
+    "discord": null,
+    "medium": null,
+    "telegram": null,
+    "mirror": null,
+    "website": ""
+  },
+  "Module": {
+    "useRank": {
+      "isUsed": true,
+      "scope": [0]
+    },
+    "useLevel": true,
+    "useMint": {
+      "isUsed": true,
+      "contract": "",
+      "background": "",
+      "description": "",
+      "name": "",
+      "autoMint": true
+    },
+    "useBadge": true
+  },
+  "OnBoarding": [],
+  "Tasks": []
+}

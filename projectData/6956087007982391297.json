@@ -1,0 +1,129 @@
+{
+  "Basic": {
+    "id": "6956087007982391297",
+    "name": "7Up DAO",
+    "domain": "7upDAO",
+    "detail": "Web3投研社区，分享Web3前沿动态，深度分析各类赛道。",
+    "logo": "https://exermon.com/buidlers/7updao/Logo.jpg",
+    "avatar": "https://exermon.com/buidlers/7updao/Logo.jpg",
+    "background": "https://exermon.com/buidlers/7updao/Banner.png",
+    "introduction": "## 关于7Up DAO \n 7UpDAO是一个Web3投研型学习社区，目前社区已经聚集了投资人、创业者、KOL、工程师、艺术家等一大批Web3领域的专业人士。旗下公会包括投研公会、海归公会、NFT公会和开发者公会。定期开展Twitter Space和青年创客松等活动。\n ## 7Up DAO激励勋章 \n 7Up DAO激励勋章是针对社区成员的激励机制，通过完成指定任务获得7UpDAO NFT PASS卡，根据任务不同而获得不同勋章以及空投奖励。\n"
+  },
+  "SM": {
+    "twitter": {
+      "id": "1510581042465312768",
+      "handleName": "7Up DAO",
+      "inviteLink": " https://twitter.com/7upDAO",
+      "link": "https://twitter.com/7upDAO"
+    },
+    "discord": {
+      "id": "957639995362009089",
+      "handleName": "7Up DAO",
+      "inviteLink": "http://discord.gg/7updao",
+      "link": "https://discord.gg/4JbzZjGb "
+    }
+    },
+  "Module": {
+    "useRank": {
+      "isUsed": true,
+      "scope": [
+        0
+      ]
+    },
+    "useLevel": true,
+    "useMint": {
+    	"isUsed": true,
+	"contract": "0x0248f5bB8507225d7F1599eC310546448B16FF64"
+    },
+    "useBadge": true
+  },
+  "OnBoarding": [
+    {
+      "type": 0
+    },
+    {
+      "type": 1
+    }
+  ],
+   "Tasks": [
+    {
+        "id": "6956088937513226247",
+        "name": "Web3文章达人-文章提交",
+        "detail": [
+            {
+                "content": "### Web3文章达人\n 上传已发表在公众号上的文章链接，完成后会获得文章达人的徽章。",
+                "type": 0
+            }
+        ],
+        "point": 200,
+        "auditType": 1,
+        "limit": 100,
+        "level": 0,
+        "startTime": 1655654400000,
+        "endTime": 1687190400000,
+        "submitFields": [
+            {
+                "name": "Link",
+                "displayName": "Link",
+                "placeholder": "已发表在公众号上的文章链接"
+            }
+        ],
+        "reward":{
+          "xp": 200
+      }
+    },
+    {
+        "id": "6956088937513226248",
+        "name": "Web3运营高手-证明提交",
+        "detail": [
+            {
+                "content": "### Web3运营高手\n 社群成员邀请：每月提交一次工作量证明",
+                "type": 0
+            }
+        ],
+        "point": 500,
+        "auditType": 1,
+        "limit": 100,
+        "level": 0,
+
+        "startTime": 1655654400000,
+        "endTime": 1687190400000,
+        "submitFields": [
+            {
+                "name": "Link",
+                "displayName": "Content",
+                "placeholder": "Your Prove of Work"
+            }
+        ],
+        "reward":{
+          "xp": 200
+      }
+    },
+    {
+        "id": "6956088937513226249",
+        "name": "Web3设计大师-工作证明提交",
+        "detail": [
+            {
+                "content": "### Web3设计大师\n 制作海报、音频后期，上传工作量证明链接",
+                "type": 0
+            }
+        ],
+        "point": 500,
+        "auditType": 1,
+        "startTime": 1655654400000,
+        "limit": 100,
+        "level": 0,
+        "endTime": 1687190400000,
+        "submitFields": [
+            {
+                "name": "Link",
+                "displayName": "Content",
+                "placeholder": "Your Prove of Work"
+            }
+        ],
+        "reward":{
+          "xp": 200
+      }
+    }
+  ]
+}
